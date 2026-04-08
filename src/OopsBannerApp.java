@@ -1,7 +1,7 @@
 class OopsBannerApp{
-//program to print Hello
+//program to print oops
     public static void main(String[] args) {
-        System.out.println("Hello");
+        System.out.println("oops");
     }
 
 }
